@@ -1,6 +1,6 @@
 ![Apnoe-lab](./header.svg)
 
-*The pause before the build. Quiet systems, living code.*
+*Inhale complexity. Exhale clarity.*
 
 ---
 
