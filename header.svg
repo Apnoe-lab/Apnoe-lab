@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="280" viewBox="0 0 840 280">
+  <defs>
+    
+    <radialGradient id="bgGlow" cx="30%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1a1008" />
+      <stop offset="55%" stop-color="#0b0e14" />
+      <stop offset="100%" stop-color="#05070a" />
+    </radialGradient>
+
+    
+    <linearGradient id="diskGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#3a1c08" stop-opacity="0" />
+      <stop offset="18%" stop-color="#d96b1f" stop-opacity="0.85" />
+      <stop offset="38%" stop-color="#ffcf70" stop-opacity="1" />
+      <stop offset="50%" stop-color="#fff6e0" stop-opacity="1" />
+      <stop offset="62%" stop-color="#ffcf70" stop-opacity="1" />
+      <stop offset="82%" stop-color="#d96b1f" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#3a1c08" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="58%" stop-color="#ff9d42" stop-opacity="0.95" />
+      <stop offset="68%" stop-color="#e06010" stop-opacity="0.5" />
+      <stop offset="85%" stop-color="#5a1e04" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <filter id="bloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+
+    <style>
+      .twinkle1 { animation: pulse 3.8s ease-in-out infinite; }
+      .twinkle2 { animation: pulse 5.2s ease-in-out infinite 1.2s; }
+      .twinkle3 { animation: pulse 4.4s ease-in-out infinite 2.1s; }
+      .breathe  { animation: haloPulse 6s ease-in-out infinite; transform-origin: 220px 140px; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.25; }
+        50%      { opacity: 1; }
+      }
+      @keyframes haloPulse {
+        0%, 100% { opacity: 0.85; transform: scale(1); }
+        50%      { opacity: 1;    transform: scale(1.04); }
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="840" height="280" rx="14" fill="url(#bgGlow)" stroke="#1f2630" stroke-width="1" />
+
+  
+  <g fill="#e6edf3">
+    <circle cx="48" cy="44" r="1.1" class="twinkle1" />
+    <circle cx="96" cy="210" r="1.3" class="twinkle2" />
+    <circle cx="140" cy="36" r="0.9" class="twinkle3" />
+    <circle cx="315" cy="52" r="1.2" class="twinkle1" />
+    <circle cx="368" cy="228" r="1.0" class="twinkle2" />
+    <circle cx="412" cy="88" r="0.8" class="twinkle3" />
+    <circle cx="775" cy="48" r="1.2" class="twinkle1" />
+    <circle cx="798" cy="195" r="1.0" class="twinkle2" />
+    <circle cx="695" cy="238" r="1.3" class="twinkle3" />
+    <circle cx="520" cy="34" r="0.9" class="twinkle2" />
+    <circle cx="615" cy="60" r="0.7" class="twinkle1" />
+    <circle cx="58" cy="155" r="0.8" class="twinkle3" />
+    <circle cx="380" cy="190" r="0.7" class="twinkle1" />
+  </g>
+
+  
+  <g>
+    
+    <ellipse cx="220" cy="140" rx="145" ry="52" fill="#e06010" opacity="0.22" filter="url(#softGlow)" transform="rotate(-10 220 140)" />
+
+    
+    <g filter="url(#bloom)" class="breathe">
+      <circle cx="220" cy="140" r="78" fill="url(#halo)" />
+      
+      <path d="M 150 132 A 72 68 0 0 1 290 132" fill="none" stroke="url(#diskGrad)" stroke-width="10" opacity="0.9" transform="rotate(-10 220 140)" />
+      
+      <path d="M 154 148 A 68 58 0 0 0 286 148" fill="none" stroke="url(#diskGrad)" stroke-width="6" opacity="0.7" transform="rotate(-10 220 140)" />
+    </g>
+
+    
+    <circle cx="220" cy="140" r="54" fill="#000000" />
+    
+    <circle cx="220" cy="140" r="54.5" fill="none" stroke="#ffdf9e" stroke-width="1.6" opacity="0.95" filter="url(#bloom)" />
+
+    
+    <g transform="rotate(-10 220 140)" filter="url(#bloom)">
+      <ellipse cx="220" cy="140" rx="158" ry="17" fill="none" stroke="url(#diskGrad)" stroke-width="11" opacity="0.95" />
+      <ellipse cx="220" cy="140" rx="135" ry="9" fill="none" stroke="#fff4d6" stroke-width="2.5" opacity="0.85" />
+    </g>
+
+    
+    <path d="M 166 135 A 54 54 0 0 1 274 135 L 274 128 Q 220 112 166 128 Z" fill="#000000" transform="rotate(-10 220 140)" opacity="0.9" />
+  </g>
+
+  
+  <g transform="translate(445, 0)">
+    <text x="0" y="128" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="10" fill="#f0f6fc">APNOÉ</text>
+
+    
+    <line x1="2" y1="146" x2="292" y2="146" stroke="url(#diskGrad)" stroke-width="2" opacity="0.8" />
+
+    
+    <text x="2" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="2" fill="#d29922">/ap.nɔ.e/  ·  a.p.n.</text>
+
+    <text x="2" y="198" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">The pause before the build. Quiet systems, living code.</text>
+  </g>
+</svg>
