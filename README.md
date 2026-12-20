@@ -1,14 +1,5 @@
 ![Apnoe-lab](./header.svg)
 
-```text
-          .  *   .      +       .      *
-               .---.    
-   +    ======( (●) )======   *    .
-               '---'            .
-    ___   ___   _  _   ___   ___
-   / _ \ | _ \ | \| | / _ \ | __|
-  |  _  ||  _/ | .` || (_) || _|
-  |_| |_||_|   |_|\_| \___/ |___|    /ap.nɔ.e/
 ```
 
 *The pause before the build. Quiet systems, living code.*
